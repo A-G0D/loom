@@ -4,7 +4,7 @@ use std::fs;
 use std::io::Cursor;
 use std::path::{Path, PathBuf};
 
-const CHROME: &str = "/Users/me/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell";
+const CHROME: &str = concat!(env!("HOME"), "/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell");
 
 unsafe extern "C" {
     fn kill(pid: i32, sig: i32) -> i32;

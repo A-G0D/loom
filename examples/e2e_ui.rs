@@ -7,7 +7,7 @@ use std::net::TcpStream;
 use std::path::Path;
 use std::time::{Duration, Instant};
 
-const SHELL: &str = "/Users/me/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell";
+const SHELL: &str = concat!(env!("HOME"), "/Library/Caches/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-mac-arm64/chrome-headless-shell");
 
 fn http(method: &str, path: &str, token: &str, body: &str) -> String {
     let mut s = TcpStream::connect("127.0.0.1:7878").expect("loom serve not running");
